@@ -4,7 +4,7 @@ A Java-based application designed to organize, prioritize, and track daily tasks
 
 ---
 
-## Features 
+## Features  
 
 - User Authentication: Secure login system (Loginclass) to access and manage personal task boards.
 
